@@ -1,0 +1,129 @@
+/* style.css - Homework 2 (copy of HW1 + new rules) */
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  color: #1f2933;
+  margin: 0;
+  background-color: #f7f5f0;
+}
+
+/* Skip to Main Content link: hidden until it receives keyboard focus */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: #ffffff;
+  color: #1d3557;
+  padding: 10px 15px;
+  font-weight: bold;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+header {
+  background-color: #1d3557;
+  color: #ffffff;
+  padding: 20px;
+}
+
+/* Step 4: nav uses inline-block and a width of about 80% */
+nav {
+  display: inline-block;
+  width: 80%;
+  background-color: #264b7a;
+  padding: 10px 20px;
+  box-sizing: border-box;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+}
+
+/* Step 5: descendant selector - only the image inside nav, about 10% */
+nav img {
+  width: 10%;
+}
+
+main {
+  background-color: #ffffff;
+  font-size: 1.1em;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px 30px;
+}
+
+footer {
+  background-color: #1d3557;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Step 3: existing li styling commented out
+li {
+  display: inline-block;
+  width: 150px;
+  text-align: center;
+}
+*/
+
+h1 {
+  text-align: center;
+  font-family: Verdana, Geneva, sans-serif;
+  color: #ffffff;
+}
+
+p {
+  line-height: 1.8;
+}
+
+main a {
+  color: #0b4f9c;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Steps 6 and 8: two-column grid, each column about 40% */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-around;
+  align-items: center;
+  row-gap: 20px;
+}
+
+/* Step 7: descendant selector - only images inside .grid */
+.grid img {
+  width: 100%;
+}
+
+/* Step 9: flex class */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
