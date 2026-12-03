@@ -1,4 +1,91 @@
-body{
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 150%;
+/* style.css - one stylesheet shared by all three HTML pages */
+
+/* Step 3: body - font family and font size */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  color: #1f2933;
+  margin: 0;
+  background-color: #f7f5f0;
+}
+
+/* Step 4: header - background color */
+header {
+  background-color: #1d3557;
+  color: #ffffff;
+  padding: 20px;
+}
+
+/* Step 5: nav - background color */
+nav {
+  background-color: #264b7a;
+  padding: 10px 20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+}
+
+/* Step 6: main - background color and font size */
+main {
+  background-color: #ffffff;
+  font-size: 1.1em;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px 30px;
+}
+
+/* Step 7: footer - background color */
+footer {
+  background-color: #1d3557;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Step 8: li - display and width */
+li {
+  display: inline-block;
+  width: 150px;
+  text-align: center;
+}
+
+/* Step 9: h1 - text alignment, font family and color */
+h1 {
+  text-align: center;
+  font-family: Verdana, Geneva, sans-serif;
+  color: #ffffff;
+}
+
+/* Step 10: p - line height */
+p {
+  line-height: 1.8;
+}
+
+/* Extra: accessible link colors (good contrast for WAVE) */
+main a {
+  color: #0b4f9c;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+/* Extra: images never overflow the page */
+img {
+  max-width: 100%;
+  height: auto;
 }
